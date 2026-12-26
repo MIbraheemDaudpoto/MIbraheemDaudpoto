@@ -1,132 +1,39 @@
-# Hi 👋, I'm Muhammad Ibraheem
+# Muhammad Ibraheem
 
-<div align="center">
+**Full-Stack Web Developer · MERN Stack · AI Integration**
+Hyderabad, Sindh, Pakistan
 
-### 🚀 BS Information Technology Student | Full Stack Web Developer | AI Enthusiast
+BS Information Technology student at Government College University Hyderabad (GCUH) and Full-Stack Web Developer at COMSTECH Solutions. I build and run live web platforms for students and businesses in Pakistan, from exam prep and government jobs portals to AI-assisted tools.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;AI+%26+Cybersecurity+Enthusiast;Campus+Ambassador;Tech+Content+Creator;Always+Learning+New+Things" />
+## Featured Projects
 
-![](https://komarev.com/ghpvc/?username=MIbraheemDaudpoto\&color=blueviolet)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [IlmPrep](https://www.ilm-prep.me) | Free HEC NSCT exam preparation platform with practice MCQs, mock tests, topic guides and AI-marked prompt writing | Next.js, Supabase, Gemini API, Vercel |
+| [SarkariPrep](https://sarkariprep.tech) | Government jobs platform for Pakistan with verified listings, exam preparation and a premium plan | Next.js, Supabase, Vercel |
+| [Khata Agent](https://ai-khata-agent.vercel.app) | Voice-first Roman Urdu ledger for shopkeepers to record udhaar by speaking | React, Node.js, speech and AI APIs |
+| WhatsApp Chat Analyzer | Analyses exported WhatsApp chats for activity, word and emoji insights | Python, data visualisation |
 
-</div>
+## Tech Stack
 
----
+- **Frontend:** React, JavaScript, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs
+- **Database:** MongoDB, Supabase / PostgreSQL
+- **AI and Tools:** Gemini API, LangChain basics, Git, GitHub, Vercel, Netlify
 
-## 👨‍💻 About Me
+## Experience
 
-🎓 BS Information Technology Student at Government College University Hyderabad (GCUH)
+- **Full-Stack Web Developer**, COMSTECH Solutions, Hyderabad · Aug 2026 to present
+- **Web Developer Intern**, Softgrid Solutions
+- **Deputy Head, Technical Committee**, IT Society GCUH
+- **Campus Ambassador**, Code with Ahsan
 
-💼 Web Developer Intern at Softgrid Solutions
+## Achievement
 
-🌟 Campus Ambassador - Code with Ahsan Community
+2x IT Talent Festival winner, including 1st Position in IT Expo: Computer Science at GCUH's 5th Talent Festival 2025.
 
-🏆 2× University Talent Festival Winner
+## Links
 
-🤖 Google AI Seekho Participant
-
-📚 Learning AI, Machine Learning, LangChain, LangGraph & Agent Development
-
-🌐 Building Full Stack Applications using MERN Stack
-
-🎥 Tech Content Creator & Founder of Digital Trends by Ibraheem
-
-
-## 🛠️ Tech Stack
-
-### Frontend
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
-![React](https://skillicons.dev/icons?i=react)
-
-### Backend
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-
-### Programming Languages
-![Python](https://skillicons.dev/icons?i=python)
-![JavaScript](https://skillicons.dev/icons?i=js)
-
-### Database
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-
-### Tools
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VSCode](https://skillicons.dev/icons?i=vscode)
-![Postman](https://skillicons.dev/icons?i=postman)
-
----
-
-## 🚀 Featured Projects
-
-### 🚔 Digital FIR System for Sindh Police
-
-*Google AI Seekho Program Hackathon*
-
-• Created a centralized digital First Information Report (FIR) software system tailored for the Sindh Police infrastructure.
-
----
-
-### 💬 WhatsApp Chat Analyzer
-
-*Competition Winner*
-
-• Developed a full-stack analytical web application to process exported WhatsApp chats and generate conversational insights, activity metrics, and engagement reports.
-
----
-
-### 📚 Master Bookland Management System
-
-*Independent Software Solution*
-
-• Engineered a comprehensive inventory and enterprise management system utilizing Lovable and Cursor to streamline business operations.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MIbraheemDaudpoto&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIbraheemDaudpoto&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MIbraheemDaudpoto&theme=tokyonight" />
-</p>
-
----
-
-## 🏅 Achievements
-
-🏆 2× University Talent Festival Winner
-
-🎓 Campus Ambassador
-
-💼 Web Developer Intern
-
-🤖 Google AI Seekho Participant
-
-📢 Tech Community Organizer
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-ibraheem-daudpoto-9a45b7245/)
-
-[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VaxESRG35fLnsRBT0z31)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/MIbraheemDaudpoto)
----
----
-⭐ From [MIbraheemDaudpoto](https://github.com/MIbraheemDaudpoto)
-
-### 💡 Quote
-
-"Learn, Build, Share, Inspire."
+- Portfolio: [mibraheem.netlify.app](https://mibraheem.netlify.app/)
+- LinkedIn: [Muhammad Ibraheem Daudpoto](https://www.linkedin.com/in/muhammad-ibraheem-daudpoto-9a45b7245/)
+- Email: ibraheemdaudpoto@gmail.com
